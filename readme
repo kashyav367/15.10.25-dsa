@@ -1,0 +1,30 @@
+Problem: Sum of Digits
+Difficulty: Easy
+Description:
+Given a non-negative integer n, return the sum of its digits. Implement your solution using a while loop.
+
+Example 1:
+Input: n = 2349
+Output: 18
+Explanation: 2 + 3 + 4 + 9 = 18
+
+Example 2:
+Input: n = 0
+Output: 0
+
+
+
+Problem: Sum of Even Digits
+Difficulty: Easy
+Description:
+Given a non-negative integer num, return the sum of its even digits. Implement your solution using a while loop.
+
+Example 1:
+Input: num = 14732
+Output: 6
+Explanation: Even digits are 4 and 2, sum = 4 + 2 = 6
+
+Example 2:
+Input: num = 2468
+Output: 20
+Explanation: All digits are even, sum = 2 + 4 + 6 + 8 = 20
